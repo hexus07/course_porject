@@ -1,0 +1,17 @@
+{
+  "pipeline": [
+    "I:\\course_porject\\notebooks\\temp_filt.las",
+    {
+      "type": "filters.smrf"
+    },
+    {
+      "type": "filters.hag_nn",
+      "count": 1
+    },
+    {
+      "type": "writers.las",
+      "filename": "I:\\course_porject\\notebooks\\temp_filt_hag.las",
+      "extra_dims": "HeightAboveGround=float32"
+    }
+  ]
+}
