@@ -1,0 +1,77 @@
+project_name: Kaunas_Lidar_Classification
+version: 1.0
+
+# Опис кожного файлу
+tiles:
+  '59_36_030':
+    location: "Petrašiūnai"
+    landscape: "Industrial"
+    features: ["Factory hangars", "Railway tracks", "Forest edge", "Warehouse clusters"]
+    terrain: "Flat (with minor embankment for railway)"
+    split: "train"
+  '58_37_027':
+    location: "Šilainiai"
+    landscape: "High-density Residential / Urban"
+    features: ["Apartment blocks", "Courtyards with trees", "Educational buildings"]
+    terrain: "Flat (Plateau)"
+    split: "train"
+  '58_37_024':
+    location: "Vakarinis aplinkkelis / IX Fortas"
+    landscape: "Mixed / Transition Zone"
+    features: ["Highway", "Roadside embankments", "Scattered vegetation", "Low-rise residential"]
+    terrain: "Flat (with larger embankments along the highway and vegetation areas)"
+    split: "train"
+  '58_36_037':
+    location: "Aleksotas"
+    landscape: "Mixed Residential / Commercial"
+    features: ["Main road", "Gardens", "Low-rise residential", "Apartment blocks", "Dense garden vegetation", "Marketplace"]
+    terrain: "Flat"
+    split: "train"
+  '58_36_026':
+    location: "Kleboniškio miškas"
+    landscape: "Dense Forest / Residential"
+    features: ["Dense coniferous and deciduous trees", "Forest paths", "Steep slopes", "Low-rise residential"]
+    terrain: "Sloped"
+    split: "train"
+  '58_36_010':
+    location: "Kauno centras"
+    landscape: "High-density/Historic Urban"
+    features: ["Perimeter block buildings", "Red tile roofs", "Narrow courtyards", "Avenues"]
+    terrain: "Flat"
+    split: "test"
+  '58_36_009':
+    location: "Kauno centras (Naujamiestis)"
+    landscape: "Dense Historical Urban / Steep Slope"
+    features: ["Perimeter blocks", "Steep retaining walls", "Dense line of street trees"]
+    terrain: "Variable"
+    split: "train"
+  '58_36_006':
+    location: "Senamiestis"
+    landscape: "Historic Urban / Riverside Park"
+    features: ["Medieval/Renaissance buildings", "Kaunas Castle ruins", "Town Hall", "River bank", "Open park spaces"]
+    terrain: "Flat (River confluence)"
+    split: "val"
+  '58_36_005':
+    location: "Santakos parkas"
+    landscape: "Recreational"
+    features: ["River bank", "Sandy/Grassy banks", "Floodplain vegetation", "Walking paths", "Stadium/Sports field"]
+    terrain: "Flat (Floodplain)"
+    split: "test"
+  '59_38_084':
+    location: "Kleboniškis"
+    landscape: "Suburban Residential / Dense Woodland"
+    features: ["Individual houses with gardens", "Dense pine forest", "Edge effects (forest-to-urban transition)", "River proximity"]
+    terrain: "Variable (Gentle slopes towards the river)"
+    split: "train"
+  '59_37_081':
+    location: "Žaliakalnis"
+    landscape: "Low-rise Residential"
+    features: ["High density of low-rise buildings", "Large sports facilities", "Large linear buildings (clinics/institutes)"]
+    terrain: "Elevated Flat Plateau"
+    split: "val"
+
+# Глобальні налаштування обробки (щоб не забути)
+processing_params:
+  downsample_factor: 6
+  hag_method: "manual_ckdtree"
+  features_used: ["hag", "intensity", "exg", "r", "g", "b"]
