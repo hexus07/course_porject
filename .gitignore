@@ -2,3 +2,5 @@
 data/
 research_articles/
 CLAUDE.md
+.claude/
+temp/
